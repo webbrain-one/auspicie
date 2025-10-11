@@ -5,8 +5,8 @@
 - 🔭 I’m currently working on: **GlucoTrack**— a diabetes predictor model using CDC diabetes health indicator dataset.
 - 🎓 I hold an MSc in Data Science and a Master's in Science Education — both with distinction.
 - 🧠 PhD in progress: Exploring innovative AI-driven solution to complex problems in Healthcare, Education, Insurance, Transportation and Agriculture.
-- 💬 Ask me about: Machine learning, Deep learning, CNNs, Computer vision, NLP, Transfer learning. API, Data Analytics, Tracking ML Flow, Cloud Computing Data pipelines, AI.
-- 🌱 Currently learning: Transformers, Explainable AI with SHAP, LIME, ML Track Flow Advanced deployment strategies.
+- 💬 Ask me about: Machine learning, Deep learning, CNNs, Computer vision, NLP, Transfer learning. API, GenAI, Object Detection, Data Analytics, Tracking ML Flow, Cloud Computing, Data pipelines, AI.
+- 🌱 Currently learning: Transformer Architecture, Explainable AI with SHAP, LIME, GradCAM, ML Track Flow, MLOPS, Advanced deployment strategies.
 
 ---
 
