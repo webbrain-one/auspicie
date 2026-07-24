@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&pause=1000&width=435&lines=Advancing+AI+Driven+Solutions!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&pause=1000&width=435&lines=Democratising+ArtificialIntelligence!)](https://git.io/typing-svg)
 
 ## 💡 About Me
 - I am a passionate Data Scientist and AI researcher focused on building innovative intelligent systems to solve real-world problems. My work spans computer vision, natural language processing, deep learning, big data and its infrastructure, data analytics.
