@@ -1,11 +1,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&pause=1000&width=435&lines=Democratising+AI!)](https://git.io/typing-svg)
 
 ## 💡 About Me
-- I am a passionate Data Scientist and AI researcher focused on building innovative intelligent systems to solve real-world problems. My work spans computer vision, natural language processing, deep learning, big data and its infrastructure, data analytics.
-- 🔭 I’m currently working on: **GlucoTrack**— a diabetes predictor model using CDC diabetes health indicator dataset.
+- I am a passionate Data Scientist and AI researcher focused on building responsive, innovative, trustworthy intelligent systems to address real-world problems. My work spans Computer Vision, Natural Language Processing, AI Engineering, Generative AI, Optical Character Recognition, Big data, Cloud Computing and its infrastructure, Data Analytics.
+- 🔭 I recently completed a project on: **GlucoTrack**— a diabetes predictor model using CDC diabetes health indicator dataset.
 - 🎓 I hold an MSc in Data Science and a Master's in Science Education — both with distinction.
 - 🧠 PhD in progress: Exploring innovative AI-driven solution to complex problems in Healthcare, Education, Insurance, Transportation and Agriculture.
-- 💬 Ask me about: Machine learning, Deep learning, CNNs, Computer vision, NLP, Transfer learning. API, GenAI, Object Detection, Data Analytics, Tracking ML Flow, Cloud Computing, Data pipelines, AI.
+- 💬 Ask me about: Machine learning, Deep learning, CNNs, Computer vision, NLP, Transfer learning. API, GenAI, Object Detection,  Optical Character Recognition, pattern Recognition, Data Analytics, Tracking ML Flow, Cloud Computing, Data pipelines, AI.
 - 🌱 Currently learning: Transformer Architecture, Explainable AI with SHAP, LIME, GradCAM, ML Track Flow, MLOPS, Advanced deployment strategies.
 
 ---
