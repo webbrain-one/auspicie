@@ -1,3 +1,5 @@
+
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&pause=1000&width=435&lines=Democratising+AI!)](https://git.io/typing-svg)
 
 ## 💡 About Me
@@ -51,7 +53,7 @@
 
 ---
 
-> ⚡ “AI won’t replace workforce, but individuals who use AI wil work efficiently than those who don’t.”
+> ⚡ “AI won’t replace workforce, but individuals who use AI will work efficiently than those who don’t.”
 
 <!---
 auspicie/auspicie is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
